@@ -7,11 +7,11 @@
   },
   "devDependencies": {
     "@types/node": "^20.14.5",
-    "@typescript-eslint/parser": "^8.0.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "cross-env": "^7.0.3",
-    "eslint": "^8.57.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-github": "file:../..",
     "typescript": "^5.6.3",
-    "typescript-eslint": "^8.12.2"
+    "typescript-eslint": "^8.74.0"
   }
 }
